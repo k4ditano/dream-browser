@@ -43,11 +43,11 @@
 +          <message name="IDS_BROWSER_LAYOUT_COMPACT" desc="In Title Case: Option for compact layout.">
 +            Compact
 +          </message>
-+          <message name="IDS_BROWSER_LAYOUT_VERTICAL" desc="In Title Case: Option for vertical layout.">
-+            Vertical
++          <message name="IDS_BROWSER_LAYOUT_VERTICAL" desc="In Title Case: Option for sidebar layout.">
++            Sidebar
 +          </message>
-+          <message name="IDS_BROWSER_LAYOUT_VERTICAL_RIGHT" desc="In Title Case: Option to move vertical tabs to the right side.">
-+            Tabs on Right Side
++          <message name="IDS_BROWSER_LAYOUT_VERTICAL_RIGHT" desc="In Title Case: Option to move the sidebar to the right side.">
++            Sidebar on Right
 +          </message>
 +        </then>
 +        <else>
@@ -63,11 +63,11 @@
 +          <message name="IDS_BROWSER_LAYOUT_COMPACT" desc="Option for compact layout.">
 +            Compact
 +          </message>
-+          <message name="IDS_BROWSER_LAYOUT_VERTICAL" desc="Option for vertical layout.">
-+            Vertical
++          <message name="IDS_BROWSER_LAYOUT_VERTICAL" desc="Option for sidebar layout.">
++            Sidebar
 +          </message>
-+          <message name="IDS_BROWSER_LAYOUT_VERTICAL_RIGHT" desc="Option to move vertical tabs to the right side.">
-+            Tabs on right side
++          <message name="IDS_BROWSER_LAYOUT_VERTICAL_RIGHT" desc="Option to move the sidebar to the right side.">
++            Sidebar on right
 +          </message>
 +        </else>
 +      </if>

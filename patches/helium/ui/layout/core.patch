@@ -72,8 +72,8 @@
 -  registry->RegisterBooleanPref(prefs::kVerticalTabsEnabled, false);
 -  registry->RegisterBooleanPref(prefs::kVerticalTabsEnabledFirstTime, false);
 +
-+  registry->RegisterIntegerPref(prefs::kHeliumLayout,
-+                                std::to_underlying(HeliumLayoutType::kClassic));
++  registry->RegisterIntegerPref(
++      prefs::kHeliumLayout, std::to_underlying(HeliumLayoutType::kVertical));
 +  registry->RegisterBooleanPref(prefs::kHeliumVerticalRightAligned, false);
 +  registry->RegisterBooleanPref(prefs::kHeliumVerticalCollapsed, false);
 +  registry->RegisterIntegerPref(prefs::kHeliumVerticalUncollapsedWidth,

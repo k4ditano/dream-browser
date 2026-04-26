@@ -5,13 +5,13 @@
        return 32;
      case LayoutConstant::kVerticalTabMinWidth:
 -      return 32;
-+      return 30;
++      return 34;
      case LayoutConstant::kVerticalTabStripUncollapsedPadding:
 -      return 12;
-+      return 6;
++      return 8;
      case LayoutConstant::kVerticalTabStripCollapsedPadding:
 -      return 8;
-+      return 4;
++      return 6;
      case LayoutConstant::kVerticalTabStripCollapsedSeparatorWidth:
        return 24;
      case LayoutConstant::kVerticalTabStripTopButtonIconSize:
@@ -356,12 +356,12 @@
    // TODO(crbug.com/465833741): Replace constant with derived value based on
    // caption buttons.
 -  static constexpr int kUncollapsedMinWidth = 126;
-+  static constexpr int kUncollapsedMinWidth = 160;
++  static constexpr int kUncollapsedMinWidth = 184;
    // TODO(crbug.com/465832180): Replace constant based width final max width for
    // view.
    static constexpr int kUncollapsedMaxWidth = 400;
 -  static constexpr int kCollapsedWidth = 48;
-+  static constexpr int kCollapsedWidth = 38;
++  static constexpr int kCollapsedWidth = 44;
    // TODO(crbug.com/465833741): Determine snapping behavior.
    static constexpr int kCollapseSnapWidth =
        (kUncollapsedMinWidth + kCollapsedWidth) / 2;
@@ -442,8 +442,8 @@
  constexpr int kResizeAreaWidth = 5;
  constexpr int kCollapsedResizeAreaWidth = 2;
  constexpr int kKeyboardResizeWidth = 50;
-+constexpr int kBottomContainerGap = 2;
-+constexpr int kDefaultWidthSnapDistance = 6;
++constexpr int kBottomContainerGap = 6;
++constexpr int kDefaultWidthSnapDistance = 10;
  }  // namespace
  
  VerticalTabStripRegionView::VerticalTabStripRegionView(
@@ -722,7 +722,7 @@
  namespace tabs {
  
 -inline constexpr int kVerticalTabStripDefaultUncollapsedWidth = 240;
-+inline constexpr int kVerticalTabStripDefaultUncollapsedWidth = 200;
++inline constexpr int kVerticalTabStripDefaultUncollapsedWidth = 216;
  
  // Per-window state for the vertical tab strip.
  struct VerticalTabStripState {
@@ -763,8 +763,8 @@
 +
 +namespace {
 +
-+constexpr int kIconSize = 14;
-+constexpr int kBasePadding = 4;
++constexpr int kIconSize = 13;
++constexpr int kBasePadding = 6;
 +
 +class VerticalNewTabButtonActionViewInterface
 +    : public views::LabelButtonActionViewInterface {
